@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Safety Timer - Set a timer for your journey">
+    <title>Safety Timer - ARIA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Header -->
+        <div id="header-container"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="container">
+                <div class="fade-in" style="max-width: 600px; margin: 0 auto;">
+                    <h1 class="mb-md">Safety Timer ⏱️</h1>
+                    <p class="text-muted mb-xl">Set a timer for your journey. If the timer expires without being
+                        stopped, an alert will be sent to your emergency contacts.</p>
+
+                    <!-- Timer Display -->
+                    <div class="timer-display">
+                        <div id="timer-display" class="timer-value">00:00</div>
+                        <p class="text-muted">Time Remaining</p>
+                    </div>
+
+                    <!-- Timer Form -->
+                    <div class="card">
+                        <form id="timer-form">
+                            <div class="grid grid-2">
+                                <div class="form-group">
+                                    <label for="timer-hours" class="form-label">Hours</label>
+                                    <input type="number" id="timer-hours" class="form-input" min="0" max="23" value="0"
+                                        placeholder="0">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="timer-minutes" class="form-label">Minutes</label>
+                                    <input type="number" id="timer-minutes" class="form-input" min="0" max="59"
+                                        value="30" placeholder="30">
+                                </div>
+                            </div>
+
+                            <div class="timer-controls">
+                                <button type="button" id="start-timer" class="btn btn-primary btn-lg">
+                                    Start Timer
+                                </button>
+                                <button type="button" id="stop-timer" class="btn btn-danger btn-lg hidden">
+                                    Stop Timer
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Info Card -->
+                    <div class="card mt-lg" style="background: rgba(184, 164, 217, 0.1);">
+                        <h4 class="mb-sm">💡 How it works</h4>
+                        <ul style="padding-left: 1.5rem; color: var(--color-text-muted);">
+                            <li>Set the duration for your journey</li>
+                            <li>The timer runs in the background</li>
+                            <li>Stop the timer when you reach safely</li>
+                            <li>If the timer expires, an alert is sent automatically</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <div id="footer-container"></div>
+
+        <!-- SOS Button -->
+        <div id="sos-container"></div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emergency Message - Send location and media to contacts">
+    <title>Emergency Message - ARIA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Header -->
+        <div id="header-container"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="container">
+                <div class="fade-in">
+                    <h1 class="mb-md">Emergency Message 📍🎙️</h1>
+                    <p class="text-muted mb-xl">Send your location history and audio/video recording to all emergency
+                        contacts instantly.</p>
+
+                    <!-- Location Tracking Card -->
+                    <div class="card mb-lg">
+                        <h3 class="card-title">📍 Location Tracking</h3>
+                        <div class="card-body">
+                            <div id="location-status" class="mb-md">
+                                <p class="text-muted">Checking location permissions...</p>
+                            </div>
+
+                            <div id="location-history" class="hidden">
+                                <h4 class="mb-sm">Recent Locations</h4>
+                                <div id="location-list" class="mb-md">
+                                    <!-- Location history will be rendered here -->
+                                </div>
+                            </div>
+
+                            <button id="start-tracking" class="btn btn-primary">
+                                📍 Start Location Tracking
+                            </button>
+                            <button id="stop-tracking" class="btn btn-secondary hidden">
+                                ⏹️ Stop Tracking
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Media Recording Card -->
+                    <div class="card mb-lg">
+                        <h3 class="card-title">🎙️ Audio/Video Recording</h3>
+                        <div class="card-body">
+                            <div class="grid grid-2 mb-md">
+                                <button id="start-audio" class="btn btn-secondary">
+                                    🎙️ Record Audio
+                                </button>
+                                <button id="start-video" class="btn btn-secondary">
+                                    📹 Record Video
+                                </button>
+                            </div>
+
+                            <div id="recording-status" class="hidden mb-md">
+                                <div
+                                    style="background: rgba(255, 107, 129, 0.1); padding: 1rem; border-radius: var(--radius-lg); text-align: center;">
+                                    <p class="text-danger" style="font-weight: 600; margin-bottom: 0.5rem;">● RECORDING
+                                    </p>
+                                    <p id="recording-timer" class="text-muted">00:00</p>
+                                    <button id="stop-recording" class="btn btn-danger btn-sm mt-sm">
+                                        ⏹️ Stop Recording
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div id="media-preview" class="hidden">
+                                <h4 class="mb-sm">Recorded Media</h4>
+                                <div id="media-container" class="mb-md">
+                                    <!-- Audio/Video preview will be shown here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Message Composition -->
+                    <div class="card mb-lg">
+                        <h3 class="card-title">✉️ Emergency Message</h3>
+                        <div class="card-body">
+                            <div class="form-group">
+                                <label for="emergency-message" class="form-label">Message (Optional)</label>
+                                <textarea id="emergency-message" class="form-textarea"
+                                    placeholder="Add a message to send with your location and media..."
+                                    rows="4"></textarea>
+                            </div>
+
+                            <div id="message-summary" class="mb-md"
+                                style="background: rgba(184, 164, 217, 0.1); padding: 1rem; border-radius: var(--radius-lg);">
+                                <h4 class="mb-sm">Will Send:</h4>
+                                <ul style="padding-left: 1.5rem; color: var(--color-text-muted);">
+                                    <li id="summary-location">Current location</li>
+                                    <li id="summary-history">Location history (last 10 points)</li>
+                                    <li id="summary-media">No media recorded</li>
+                                    <li id="summary-contacts">0 emergency contacts</li>
+                                </ul>
+                            </div>
+
+                            <button id="send-emergency-message" class="btn btn-danger btn-lg" style="width: 100%;">
+                                🚨 Send Emergency Message
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Info Card -->
+                    <div class="card" style="background: rgba(255, 107, 129, 0.1);">
+                        <h4 class="mb-sm">⚠️ Important Information</h4>
+                        <ul style="padding-left: 1.5rem; color: var(--color-text-muted);">
+                            <li>Location tracking runs in the background</li>
+                            <li>Audio/video recordings are stored locally</li>
+                            <li>Messages include your last known location</li>
+                            <li>All emergency contacts will receive the alert</li>
+                            <li>Grant location and media permissions when prompted</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <div id="footer-container"></div>
+
+        <!-- SOS Button -->
+        <div id="sos-container"></div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/emergency.js"></script>
+</body>
+
+</html>

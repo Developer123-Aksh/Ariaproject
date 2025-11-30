@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alerts Log - View your safety alerts">
+    <title>Alerts - ARIA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Header -->
+        <div id="header-container"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="container">
+                <div class="fade-in">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                        <div>
+                            <h1 class="mb-sm">Alerts Log 🔔</h1>
+                            <p class="text-muted">View and manage your safety alerts</p>
+                        </div>
+                        <button id="clear-all-alerts" class="btn btn-ghost">
+                            Clear All
+                        </button>
+                    </div>
+
+                    <!-- Alerts List -->
+                    <div id="alerts-list" class="alert-list">
+                        <!-- Alerts will be rendered here by JavaScript -->
+                    </div>
+
+                    <!-- Info Card -->
+                    <div class="card mt-xl" style="background: rgba(255, 139, 171, 0.1);">
+                        <h4 class="mb-sm">🔔 Alert Types</h4>
+                        <div style="display: grid; gap: 1rem; margin-top: 1rem;">
+                            <div>
+                                <strong style="color: var(--color-sos);">SOS</strong>
+                                <p class="text-muted text-sm">Emergency SOS button was activated</p>
+                            </div>
+                            <div>
+                                <strong style="color: var(--color-primary);">TIMER</strong>
+                                <p class="text-muted text-sm">Safety timer expired without being stopped</p>
+                            </div>
+                            <div>
+                                <strong style="color: var(--color-accent);">MANUAL</strong>
+                                <p class="text-muted text-sm">Manually triggered alert</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <div id="footer-container"></div>
+
+        <!-- SOS Button -->
+        <div id="sos-container"></div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

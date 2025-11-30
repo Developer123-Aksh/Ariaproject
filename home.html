@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ARIA Dashboard - Your safety at a glance">
+    <title>Home - ARIA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Header -->
+        <div id="header-container"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="container">
+                <!-- Welcome Section -->
+                <div class="dashboard-header fade-in">
+                    <h1 class="welcome-text">Welcome back! 👋</h1>
+                    <p class="text-muted">Stay safe and connected with ARIA</p>
+                </div>
+
+                <!-- Map Preview -->
+                <div class="map-preview fade-in">
+                    <img src="assets/img/map-preview.png" alt="Route Map">
+                    <div class="user-dot"></div>
+                </div>
+
+                <!-- Quick Actions -->
+                <section class="quick-actions">
+                    <h2 class="section-title">Quick Actions</h2>
+                    <div class="grid grid-3">
+                        <a href="timer.html" class="card action-card">
+                            <div class="action-icon">⏱️</div>
+                            <h3 class="card-title">Safety Timer</h3>
+                            <p class="text-muted">Set a timer for your journey</p>
+                        </a>
+
+                        <a href="fake-call.html" class="card action-card">
+                            <div class="action-icon">📞</div>
+                            <h3 class="card-title">Fake Call</h3>
+                            <p class="text-muted">Generate a fake incoming call</p>
+                        </a>
+
+                        <a href="emergency-message.html" class="card action-card">
+                            <div class="action-icon">📍</div>
+                            <h3 class="card-title">Emergency Message</h3>
+                            <p class="text-muted">Send location & media</p>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Emergency Contacts Preview -->
+                <section class="mt-xl">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Emergency Contacts</h3>
+                            <a href="contacts.html" class="text-primary text-sm">View All →</a>
+                        </div>
+                        <div id="contacts-preview" class="card-body">
+                            <!-- Contacts will be rendered here by JavaScript -->
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recent Alerts Preview -->
+                <section class="mt-xl">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Recent Alerts</h3>
+                            <a href="alerts.html" class="text-primary text-sm">View All →</a>
+                        </div>
+                        <div id="alerts-preview" class="card-body">
+                            <!-- Alerts will be rendered here by JavaScript -->
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <div id="footer-container"></div>
+
+        <!-- SOS Button -->
+        <div id="sos-container"></div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

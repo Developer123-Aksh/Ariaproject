@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emergency Contacts - Manage your trusted contacts">
+    <title>Emergency Contacts - ARIA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Header -->
+        <div id="header-container"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="container">
+                <div class="fade-in">
+                    <h1 class="mb-md">Emergency Contacts 👥</h1>
+                    <p class="text-muted mb-xl">Manage your trusted contacts who will be notified in case of an
+                        emergency.</p>
+
+                    <!-- Add Contact Form -->
+                    <div class="card mb-xl">
+                        <h3 class="card-title">Add New Contact</h3>
+                        <form id="add-contact-form">
+                            <div class="grid grid-3">
+                                <div class="form-group">
+                                    <label for="contact-name" class="form-label">Name</label>
+                                    <input type="text" id="contact-name" class="form-input" placeholder="Jane Doe"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact-phone" class="form-label">Phone Number</label>
+                                    <input type="tel" id="contact-phone" class="form-input"
+                                        placeholder="+91 98765 43210" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact-relationship" class="form-label">Relationship</label>
+                                    <select id="contact-relationship" class="form-select" required>
+                                        <option value="">Select...</option>
+                                        <option value="Mother">Mother</option>
+                                        <option value="Father">Father</option>
+                                        <option value="Sibling">Sibling</option>
+                                        <option value="Friend">Friend</option>
+                                        <option value="Partner">Partner</option>
+                                        <option value="Colleague">Colleague</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                ➕ Add Contact
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contacts List -->
+                    <div>
+                        <h2 class="section-title">Your Contacts</h2>
+                        <div id="contacts-list" class="contact-list">
+                            <!-- Contacts will be rendered here by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Info Card -->
+                    <div class="card mt-xl" style="background: rgba(184, 164, 217, 0.1);">
+                        <h4 class="mb-sm">💡 Best Practices</h4>
+                        <ul style="padding-left: 1.5rem; color: var(--color-text-muted);">
+                            <li>Add at least 3 emergency contacts</li>
+                            <li>Include contacts who are usually available</li>
+                            <li>Inform your contacts that they're listed</li>
+                            <li>Keep contact information up to date</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <div id="footer-container"></div>
+
+        <!-- SOS Button -->
+        <div id="sos-container"></div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fake Call Generator - Create a realistic fake call">
+    <title>Fake Call - ARIA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!-- Header -->
+        <div id="header-container"></div>
+
+        <!-- Main Content -->
+        <main class="content">
+            <div class="container">
+                <div class="fade-in" style="max-width: 600px; margin: 0 auto;">
+                    <h1 class="mb-md">Fake Call Generator 📞</h1>
+                    <p class="text-muted mb-xl">Generate a realistic incoming call to help you exit uncomfortable
+                        situations safely and discreetly.</p>
+
+                    <!-- Fake Call Form -->
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="form-group">
+                                <label for="caller-name" class="form-label">Caller Name</label>
+                                <input type="text" id="caller-name" class="form-input" placeholder="Mom" value="Mom">
+                            </div>
+
+                            <button type="button" id="trigger-fake-call" class="btn btn-primary btn-lg"
+                                style="width: 100%;">
+                                📞 Trigger Fake Call
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Presets -->
+                    <div class="card mt-lg">
+                        <h3 class="card-title">Quick Presets</h3>
+                        <div class="grid grid-2">
+                            <button class="btn btn-secondary"
+                                onclick="document.getElementById('caller-name').value='Mom'; document.getElementById('trigger-fake-call').click();">
+                                👩 Mom
+                            </button>
+                            <button class="btn btn-secondary"
+                                onclick="document.getElementById('caller-name').value='Best Friend'; document.getElementById('trigger-fake-call').click();">
+                                👭 Best Friend
+                            </button>
+                            <button class="btn btn-secondary"
+                                onclick="document.getElementById('caller-name').value='Work'; document.getElementById('trigger-fake-call').click();">
+                                💼 Work
+                            </button>
+                            <button class="btn btn-secondary"
+                                onclick="document.getElementById('caller-name').value='Emergency'; document.getElementById('trigger-fake-call').click();">
+                                🚨 Emergency
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Info Card -->
+                    <div class="card mt-lg" style="background: rgba(244, 166, 200, 0.1);">
+                        <h4 class="mb-sm">💡 When to use</h4>
+                        <ul style="padding-left: 1.5rem; color: var(--color-text-muted);">
+                            <li>Exit uncomfortable conversations</li>
+                            <li>Leave unwanted situations discreetly</li>
+                            <li>Create a reason to step away</li>
+                            <li>Maintain your safety without confrontation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <div id="footer-container"></div>
+
+        <!-- SOS Button -->
+        <div id="sos-container"></div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
